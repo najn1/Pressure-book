@@ -35,6 +35,9 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           packages: platform-tools
+         
+      - name: Make Gradle executable
+        run: chmod +x ./gradlew
 
       - name: Run tests
         run: ./gradlew testDebugUnitTest
